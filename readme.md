@@ -15,7 +15,7 @@ A classic slip: working out `15−6+3` as 6. That adds `6+3` first and then take
 
 Plus and minus are equal, so neither one goes first. **Work from left to right.** `15−6` is 9. Then `9+3` is 12.
 
-### **Parentheses First**
+## **Parentheses First**
 
 Parentheses are round brackets. Work out what is inside the brackets first. Then follow the other rules as usual.
 
@@ -23,7 +23,7 @@ Parentheses are round brackets. Work out what is inside the brackets first. Then
 
 Without brackets, 8 + 2 * 5 is 8 + 10, which is 18. The brackets change the answer.
 
-### **Brackets Inside Brackets**
+## **Brackets Inside Brackets**
 
 Look at 3  (20 - (10 - 6)). It has brackets inside brackets.
 
@@ -34,3 +34,13 @@ Next, 20 - 4 is 16. Now it is 3 * 16.
 Last, 3 * 16 is 48.
 
 So when brackets sit inside brackets, work out the inner ones first.
+
+## **The Fraction Bar Groups**
+Type `12+65−2` into a calculator as 12 + 6 ÷ 5 - 2. It says 11.2, but the answer is 6. The calculator divided only the 6 by 5.
+
+A fraction bar means divide. The answer of a division is called the *quotient*.
+The bar also **groups**. Everything on top counts as one number. Everything below counts as one number.
+
+So work out the top: `12+6` is 18. Work out the bottom: `5−2` is 3. Then divide: `183` is 6.
+
+On a calculator, put brackets around the top and around the bottom.
